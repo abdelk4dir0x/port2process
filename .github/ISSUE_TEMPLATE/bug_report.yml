@@ -1,0 +1,82 @@
+name: Bug report
+description: Report a reproducible problem with port2process
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug. `port2process` is a facts-only tool, so
+        please include exact status text you saw (for example `Access denied`
+        or `Not available`) — it is useful diagnostic information.
+
+        Do **not** report security vulnerabilities here. Use GitHub's private
+        vulnerability reporting instead.
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Release version, source commit, or "latest source"
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11
+        - Windows 10
+        - Windows Server
+        - Other / not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: launch
+    attributes:
+      label: How did you launch it?
+      options:
+        - Packaged release (port2process.exe)
+        - Python source (py main.py)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem clearly and include exact status text or error messages.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I ran `tools\run_ui_tests.ps1` and all tests passed
+          required: false
+        - label: I checked that this is not already reported
+          required: true

@@ -1,0 +1,15 @@
+# Normalize text line endings in the repository.
+* text=auto eol=lf
+
+# Windows scripts must keep CRLF.
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary assets are never normalized.
+*.png binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.sqlite3 binary
+*.zip binary

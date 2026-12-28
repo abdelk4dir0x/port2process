@@ -1,0 +1,46 @@
+name: Feature request
+description: Suggest a fact-based improvement or new view
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please keep requests aligned with the project's facts-only policy.
+        Features that add scores, verdicts, alerts, or security judgments will
+        not be accepted.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the investigation task that is currently difficult.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What should the app show or do? Keep it factual and specific.
+    validations:
+      required: true
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Real data source
+      description: Which OS API, file, or existing data would provide this value?
+      placeholder: "e.g. psutil.net_connections(), WinVerifyTrust, PE version resource"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Policy checks
+      options:
+        - label: This adds no scores, verdicts, gauges, or security labels
+          required: true
+        - label: This requires no network access or telemetry
+          required: true

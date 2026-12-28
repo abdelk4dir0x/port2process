@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "port2process"
+version = "1.0.0"
+description = "Offline-first Windows app for investigating open ports, TCP/UDP connections, and the processes that own them."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "port2process contributors" }]
+keywords = [
+  "windows", "ports", "netstat", "process-explorer", "networking",
+  "tcp", "udp", "sqlite", "pyside6", "offline-first", "forensics"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Win32 (MS Windows)",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: System :: Networking :: Monitoring",
+  "Topic :: System :: Systems Administration",
+]
+dependencies = [
+  "PySide6>=6.8",
+  "psutil>=5.9",
+  "pywin32>=306; sys_platform == 'win32'",
+]
+
+[project.urls]
+Homepage = "https://github.com/abdelk4dir0x/port2process"
+Issues = "https://github.com/abdelk4dir0x/port2process/issues"
+Changelog = "https://github.com/abdelk4dir0x/port2process/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["p2p", "p2p.core", "p2p.ui", "p2p.ui.pages"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
