@@ -129,8 +129,8 @@ Everything is offline-first. There is no network access, telemetry, or cloud syn
 ## Development
 
 ```powershell
-# Install dependencies
-py -m pip install -r requirements.txt
+# Install dependencies (including pytest for tests)
+py -m pip install -r requirements-dev.txt
 
 # Run the app from source
 py main.py

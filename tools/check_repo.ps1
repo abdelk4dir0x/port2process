@@ -7,7 +7,7 @@ Write-Host '== Required files =='
 $required = @(
     'README.md', 'LICENSE', 'CHANGELOG.md', 'CONTRIBUTING.md',
     'SECURITY.md', 'CODE_OF_CONDUCT.md', 'TESTING.md', 'pyproject.toml',
-    'requirements.txt', 'p2p.spec', 'build.ps1', 'main.py', 'run.ps1',
+    'requirements.txt', 'requirements-dev.txt', 'p2p.spec', 'build.ps1', 'main.py', 'run.ps1',
     '.gitignore', '.gitattributes',
     'docs\USER_GUIDE.md', 'docs\FAQ.md', 'docs\PRIVACY.md',
     'docs\ARCHITECTURE.md', 'docs\RELEASING.md',

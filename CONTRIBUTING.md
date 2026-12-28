@@ -29,7 +29,7 @@ git clone https://github.com/abdelk4dir0x/port2process.git
 cd port2process
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
-py -m pip install -r requirements.txt
+py -m pip install -r requirements-dev.txt
 py main.py
 ```
 
